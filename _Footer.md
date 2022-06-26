@@ -1,1 +1,4 @@
-![lamb-weston-1200x589](https://user-images.githubusercontent.com/90186074/175797839-0926e01d-abb1-4766-836c-1d47518ac461.jpg)
+
+                       
+![lambweston-01](https://user-images.githubusercontent.com/90186074/175807042-88adf105-6f0d-4e9f-82bb-d28455804658.png)
+
