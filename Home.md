@@ -1,3 +1,6 @@
-Welcome to the Team-10-LWM-Project wiki!
+Welcome to the Team-10 wiki page!
+*******
+Team 10 consists of 6 members. Naomi, Mark, Martins, Owen, Lars and Paolina. 
+*******
+Our client is Lamb Weston Meijer.
 
-It's the best wiki EUW, trust me
